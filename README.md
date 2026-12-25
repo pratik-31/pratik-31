@@ -8,9 +8,4 @@ Backend engineer working mainly in Python, Django and PostgreSQL, with Next.js a
 
 **Stack:** Python · Django · FastAPI · PostgreSQL · Redis · Cassandra · Kafka · TypeScript · Next.js · AWS · GCP
 
-**Selected projects**
-- [spareiq](https://github.com/pratik-31/spareiq): automotive parts ordering platform (Next.js, Prisma, PostgreSQL)
-- [multisig-wallet-AA](https://github.com/pratik-31/multisig-wallet-AA): multi-signature wallet with account abstraction (Solidity, Next.js)
-- [CrowdChain](https://github.com/pratik-31/CrowdChain): on-chain crowdfunding ([live](https://crowd-chain-cxkw.vercel.app))
-
 [LinkedIn](https://www.linkedin.com/in/pratikagarwal31/) · pratikkumar.agarwal123@gmail.com
